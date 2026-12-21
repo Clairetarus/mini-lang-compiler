@@ -1,0 +1,5 @@
+// test 3: gives the optimizer something to improve
+int x = 2 + 3 * 4;
+int y = x;
+int z = x * 1;
+write(z);
