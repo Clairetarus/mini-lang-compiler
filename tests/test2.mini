@@ -1,0 +1,13 @@
+// test 2: if/else and while
+int a = 5;
+float b;
+read(a);
+b = 2.5 * a;
+if (a > 3) {
+    write(a);
+} else {
+    write(b);
+}
+while (a > 0) {
+    a = a - 1;
+}
