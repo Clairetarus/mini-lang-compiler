@@ -1,0 +1,6 @@
+int a = 5;
+int a;
+float b = 2.5;
+a = b;
+c = 3;
+write(d);
