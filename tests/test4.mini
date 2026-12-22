@@ -1,0 +1,16 @@
+// test 4: while loop, float math and if/else
+int n = 5;
+int total = 0;
+float avg;
+while (n > 0) {
+    total = total + n;
+    n = n - 1;
+}
+write(total);
+avg = total / 2.0;
+write(avg);
+if (total > 10) {
+    write(1);
+} else {
+    write(0);
+}
